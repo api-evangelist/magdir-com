@@ -1,0 +1,30 @@
+aid: magdir-com
+name: Magdir
+description: 'Magdir is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/magdir-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-16'
+modified: '2026-12-16'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://magdir.com/
+- type: Documentation
+  url: https://magdir.com/mcp-server/
+x-submission-notes: 'Magdir provides read-only electronic component lookup, inductor datasheets and magnetic
+  part comparison. Public MCP endpoint: https://magdir.com/mcp (Streamable HTTP; no API key). Official
+  MCP Registry entry: com.magdir/mcp, version 1.1.0. Please review this public MCP server for your catalog.'
+x-submission-probe: 200 https://magdir.com/ | z=301 | docs:301 api:307 openapi.json:307 llms.txt:200  |
+  park= | Inductor Datasheets &amp; Magnetic Component Directory | Magdir | apis.io=404 gh=no
